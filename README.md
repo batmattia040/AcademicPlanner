@@ -1,9 +1,10 @@
 # Academic Planner
 
-!\[Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter\&logoColor=white)
-!\[Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart\&logoColor=white)
-!\[Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase\&logoColor=black)
-!\[Riverpod](https://img.shields.io/badge/State%20management-Riverpod-7B61FF)
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
+![Riverpod](https://img.shields.io/badge/State_Management-Riverpod-7B61FF)
 
 **Organizza gli impegni universitari, gestisci il tempo di studio e tieni a portata di mano il tuo profilo studente.**
 
