@@ -114,11 +114,6 @@ Progetto universitario, versione iniziale 1.0. Il profilo studente viene salvato
 
 Academic Planner è un progetto universitario sviluppato in collaborazione da:
 
-
-
-\- \[@batmattia040](https://github.com/batmattia040)
-
-\- \[@Cristian03m](https://github.com/Cristian03m)
-
-\- \[@juliapalmieri](https://github.com/juliapalmieri)
-
+- [@batmattia040](https://github.com/batmattia040)
+- [@Cristian03m](https://github.com/Cristian03m)
+- [@juliapalmieri](https://github.com/juliapalmieri)
